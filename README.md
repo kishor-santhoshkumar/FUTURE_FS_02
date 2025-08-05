@@ -28,21 +28,6 @@ Build a responsive, user-friendly mini e-commerce platform with essential shoppi
 
 ---
 
-## 📁 Folder Structure (Basic Example)
-
-/ecommerce-app
-├── public/
-├── src/
-│ ├── components/
-│ ├── pages/
-│ ├── context/ (or redux/)
-│ └── App.js / index.js
-├── package.json
-└── tailwind.config.js / postcss.config.js
-
-
----
-
 ## 🧪 How to Run Locally
 
 ```bash
