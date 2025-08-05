@@ -1,30 +1,59 @@
-# Personal portfolio website
+# 🛒 Mini E-commerce Platform
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+## 📌 Task 2 - Internship Project
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/kishor-santhoshkumars-projects/v0-personal-portfolio-website)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/cEEMkPBxm7F)
+Build a responsive, user-friendly mini e-commerce platform with essential shopping features such as product listings, cart management, and a simulated checkout process.
 
-## Overview
+---
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## 🚀 Features
 
-## Deployment
+- ✅ Product listing with search and filter functionality  
+- ✅ Add to cart, update quantity, and remove items  
+- ✅ Checkout simulation with form validation  
+- ✅ Optional: User authentication and order history  
+- ✅ Clean, responsive UI using Tailwind CSS or Bootstrap
 
-Your project is live at:
+---
 
-**[https://vercel.com/kishor-santhoshkumars-projects/v0-personal-portfolio-website](https://vercel.com/kishor-santhoshkumars-projects/v0-personal-portfolio-website)**
+## 🛠 Tech Stack
 
-## Build your app
+| Category        | Technology                         |
+|-----------------|-------------------------------------|
+| **Frontend**    | React.js / Next.js                 |
+| **Styling**     | Tailwind CSS / Bootstrap           |
+| **State Mgmt**  | useContext / Redux / Zustand       |
+| **Backend**     | Node.js + Express.js *(optional)*  |
+| **Database**    | MongoDB / Firebase / PostgreSQL *(optional)*  |
 
-Continue building your app on:
+---
 
-**[https://v0.dev/chat/projects/cEEMkPBxm7F](https://v0.dev/chat/projects/cEEMkPBxm7F)**
+## 📁 Folder Structure (Basic Example)
 
-## How It Works
+/ecommerce-app
+├── public/
+├── src/
+│ ├── components/
+│ ├── pages/
+│ ├── context/ (or redux/)
+│ └── App.js / index.js
+├── package.json
+└── tailwind.config.js / postcss.config.js
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+
+---
+
+## 🧪 How to Run Locally
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/kishor-santhoshkumar/FUTURE_FS_02.git
+
+# 2. Navigate to the project folder
+cd FUTURE_FS_02
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev   # or npm start
